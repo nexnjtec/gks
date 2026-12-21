@@ -4,15 +4,15 @@ const EMAIL = "concepts.solutions.ke@gmail.com";
 // Add, remove or edit jobs here. They appear as cards automatically.
 const JOBS = [
   {
-    img: "images/media.png",
+    img: "images/mediapost.png",
     title: "Creative Media Lead",
     sub: "Photography & Videography",
     location: "Nakuru, Kenya",
     type: "Full-time",
     points: [
-      "2–3 years experience in media production",
-      "Strong photography/videography portfolio",
-      "Degree/Diploma in Film, Media, Photography (preferred)"
+      // "2–3 years experience in media production",
+      // "Strong photography/videography portfolio",
+      // "Degree/Diploma in Film, Media, Photography (preferred)"
     ],
     submit: "Portfolio/Showreel link (required), comprehensive CV and cover letter"
   }
@@ -20,12 +20,11 @@ const JOBS = [
 
 // Past placements. Add an image path (e.g. "images/placement1.jpg") to show a photo.
 const PAST = [
-  { role: "Head Teacher", place: "Private primary school", img: "images/admin.png" },
-  { role: "Deputy Principal", place: "Secondary school", img: "images/gk.jpg" },
-  { role: "Accountant", place: "Educational institution", img: "images/Accountant.png" },
-  { role: "ICT $ Robotics Teacher", place: "Primary School", img: "images/robotics.png" },
+  { role: "Head Teacher", place: "Private primary school", img: "images/gk admin post.png" },
+  { role: "Accountant", place: "Hotel Sykimau", img: "images/TELLER.png" },
+  { role: "ICT $ Robotics Teacher", place: "Primary School", img: "images/robo.png" },
   { role: "Cashier", place: "Hotel Start up", img: "images/cashier.jpeg" },
-  { role: "Administrator", place: "College", img: "images/gk.jpg" }
+  { role: "Art & Design Instructor", place: "Junior School", img: "images/ARTS.png" }
 ];
 /* ============================================ */
 
