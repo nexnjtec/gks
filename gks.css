@@ -10,7 +10,7 @@
   /* ===== PLAY WITH THESE ===== */
   /* Swap for your own photo, e.g. url('images/hero.jpg') or an Unsplash link */
   --hero-image:url('images/dec.png');
-  --hero-overlay:rgba(74, 31, 130, 0.132); /* left-side tint so the text stays readable */
+  --hero-overlay:rgba(83, 22, 163, 0.627); /* left-side tint so the text stays readable */
 
   --page-width:1100px;   /* how wide the content "box" is (invisible) */
   --page-bg:#ffffff;     /* background behind the whole page */
@@ -177,7 +177,7 @@ h1,h2,h3{
 /* Hero */
 .hero{
 background:
-    linear-gradient(90deg, var(--hero-overlay) 0%, rgba(114, 41, 192, 0.085) 60%, rgba(114, 41, 192, 0.077) 100%),
+    linear-gradient(90deg, var(--hero-overlay) 0%, rgba(114, 41, 192, 0.783) 60%, rgba(114, 41, 192, 0.593) 100%),
     var(--hero-image) center/cover no-repeat,
     var(--purple);
     height: 100vh;
