@@ -22,7 +22,7 @@ const JOBS = [
 const PAST = [
   { role: "Head Teacher", place: "Private primary school", img: "images/gk admin post.png" },
   { role: "Accountant", place: "Hotel Sykimau", img: "images/TELLER.png" },
-  { role: "ICT $ Robotics Teacher", place: "Primary School", img: "images/robo.png" },
+  { role: "ICT $ Robotics Teacher", place: "Primary School", img: "images/ROBO.png" },
   { role: "Cashier", place: "Hotel Start up", img: "images/cashier.jpeg" },
   { role: "Art & Design Instructor", place: "Junior School", img: "images/ARTS.png" }
 ];
